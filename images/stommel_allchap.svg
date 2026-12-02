@@ -1,0 +1,1351 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="288pt" viewBox="0 0 468 288" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T08:02:33.377269</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 288 
+L 468 288 
+L 468 0 
+L 0 0 
+L 0 288 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 68.83 260.21457 
+L 457.2 260.21457 
+L 457.2 10.8 
+L 68.83 10.8 
+L 68.83 260.21457 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 289.803297 199.626928 
+C 309.902576 199.626928 329.181347 197.147085 343.393683 192.733554 
+C 357.60602 188.320023 365.591548 182.333151 365.591548 176.091476 
+C 365.591548 169.849801 357.60602 163.862928 343.393683 159.449398 
+C 329.181347 155.035867 309.902576 152.556023 289.803297 152.556023 
+C 269.704018 152.556023 250.425248 155.035867 236.212911 159.449398 
+C 222.000575 163.862928 214.015047 169.849801 214.015047 176.091476 
+C 214.015047 182.333151 222.000575 188.320023 236.212911 192.733554 
+C 250.425248 197.147085 269.704018 199.626928 289.803297 199.626928 
+z
+" clip-path="url(#pa64e3111a7)" style="fill: #a61c00; stroke: #a61c00; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 377.348224 152.556023 
+C 382.161165 152.556023 386.777628 150.949864 390.180891 148.091285 
+C 393.584154 145.232705 395.496355 141.355095 395.496355 137.312453 
+C 395.496355 133.269811 393.584154 129.3922 390.180891 126.533621 
+C 386.777628 123.675041 382.161165 122.068882 377.348224 122.068882 
+C 372.535284 122.068882 367.918821 123.675041 364.515558 126.533621 
+C 361.112295 129.3922 359.200093 133.269811 359.200093 137.312453 
+C 359.200093 141.355095 361.112295 145.232705 364.515558 148.091285 
+C 367.918821 150.949864 372.535284 152.556023 377.348224 152.556023 
+z
+" clip-path="url(#pa64e3111a7)" style="fill: #b45f06; stroke: #b45f06; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="me1a9bea7bd" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#me1a9bea7bd" x="68.83" y="260.21457" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <!-- 1 mm -->
+      <g transform="translate(54.166719 274.861055) scale(0.1 -0.1)">
+       <defs>
+        <path id="Verdana-14" d="M 3388 0 
+L 869 0 
+L 869 475 
+L 1838 475 
+L 1838 3594 
+L 869 3594 
+L 869 4019 
+Q 1066 4019 1291 4051 
+Q 1516 4084 1631 4147 
+Q 1775 4225 1858 4345 
+Q 1941 4466 1953 4669 
+L 2438 4669 
+L 2438 475 
+L 3388 475 
+L 3388 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="Verdana-3" transform="scale(0.015625)"/>
+        <path id="Verdana-50" d="M 5672 0 
+L 5084 0 
+L 5084 1988 
+Q 5084 2213 5064 2422 
+Q 5044 2631 4978 2756 
+Q 4906 2891 4772 2959 
+Q 4638 3028 4384 3028 
+Q 4138 3028 3891 2904 
+Q 3644 2781 3397 2591 
+Q 3406 2519 3412 2423 
+Q 3419 2328 3419 2234 
+L 3419 0 
+L 2831 0 
+L 2831 1988 
+Q 2831 2219 2811 2426 
+Q 2791 2634 2725 2759 
+Q 2653 2894 2518 2961 
+Q 2384 3028 2131 3028 
+Q 1891 3028 1648 2909 
+Q 1406 2791 1166 2606 
+L 1166 0 
+L 578 0 
+L 578 3491 
+L 1166 3491 
+L 1166 3103 
+Q 1441 3331 1714 3459 
+Q 1988 3588 2297 3588 
+Q 2653 3588 2901 3438 
+Q 3150 3288 3272 3022 
+Q 3628 3322 3922 3455 
+Q 4216 3588 4550 3588 
+Q 5125 3588 5398 3239 
+Q 5672 2891 5672 2266 
+L 5672 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Verdana-14"/>
+       <use xlink:href="#Verdana-3" transform="translate(63.578125 0)"/>
+       <use xlink:href="#Verdana-50" transform="translate(98.734375 0)"/>
+       <use xlink:href="#Verdana-50" transform="translate(196 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#me1a9bea7bd" x="177.718785" y="260.21457" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <!-- 1 m -->
+      <g transform="translate(167.918785 274.861055) scale(0.1 -0.1)">
+       <use xlink:href="#Verdana-14"/>
+       <use xlink:href="#Verdana-3" transform="translate(63.578125 0)"/>
+       <use xlink:href="#Verdana-50" transform="translate(98.734375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#me1a9bea7bd" x="286.60757" y="260.21457" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <!-- 1 km -->
+      <g transform="translate(273.848195 274.861055) scale(0.1 -0.1)">
+       <defs>
+        <path id="Verdana-4e" d="M 3747 0 
+L 2972 0 
+L 1572 1528 
+L 1191 1166 
+L 1191 0 
+L 603 0 
+L 603 4863 
+L 1191 4863 
+L 1191 1744 
+L 2888 3491 
+L 3628 3491 
+L 2006 1878 
+L 3747 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Verdana-14"/>
+       <use xlink:href="#Verdana-3" transform="translate(63.578125 0)"/>
+       <use xlink:href="#Verdana-4e" transform="translate(98.734375 0)"/>
+       <use xlink:href="#Verdana-50" transform="translate(157.921875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#me1a9bea7bd" x="359.200093" y="260.21457" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <!-- 100 km -->
+      <g transform="translate(340.082906 274.861055) scale(0.1 -0.1)">
+       <defs>
+        <path id="Verdana-13" d="M 3647 2328 
+Q 3647 1075 3255 489 
+Q 2863 -97 2038 -97 
+Q 1200 -97 814 497 
+Q 428 1091 428 2322 
+Q 428 3563 818 4155 
+Q 1209 4747 2038 4747 
+Q 2875 4747 3261 4145 
+Q 3647 3544 3647 2328 
+z
+M 2825 909 
+Q 2934 1163 2973 1505 
+Q 3013 1847 3013 2328 
+Q 3013 2803 2973 3153 
+Q 2934 3503 2822 3747 
+Q 2713 3988 2523 4109 
+Q 2334 4231 2038 4231 
+Q 1744 4231 1551 4109 
+Q 1359 3988 1247 3741 
+Q 1141 3509 1102 3137 
+Q 1063 2766 1063 2322 
+Q 1063 1834 1097 1506 
+Q 1131 1178 1244 919 
+Q 1347 675 1536 547 
+Q 1725 419 2038 419 
+Q 2331 419 2525 541 
+Q 2719 663 2825 909 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Verdana-14"/>
+       <use xlink:href="#Verdana-13" transform="translate(63.578125 0)"/>
+       <use xlink:href="#Verdana-13" transform="translate(127.15625 0)"/>
+       <use xlink:href="#Verdana-3" transform="translate(190.734375 0)"/>
+       <use xlink:href="#Verdana-4e" transform="translate(225.890625 0)"/>
+       <use xlink:href="#Verdana-50" transform="translate(285.078125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#me1a9bea7bd" x="424.703395" y="260.21457" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <!-- $R_e$ -->
+      <g transform="translate(418.903395 274.861055) scale(0.1 -0.1)">
+       <defs>
+        <path id="DejaVuSans-Oblique-35" d="M 1613 4147 
+L 1294 2491 
+L 2106 2491 
+Q 2584 2491 2879 2755 
+Q 3175 3019 3175 3444 
+Q 3175 3784 2976 3965 
+Q 2778 4147 2406 4147 
+L 1613 4147 
+z
+M 2772 2241 
+Q 2972 2194 3105 2009 
+Q 3238 1825 3413 1275 
+L 3809 0 
+L 3144 0 
+L 2778 1197 
+Q 2638 1659 2453 1815 
+Q 2269 1972 1888 1972 
+L 1191 1972 
+L 806 0 
+L 172 0 
+L 1081 4666 
+L 2503 4666 
+Q 3150 4666 3495 4373 
+Q 3841 4081 3841 3531 
+Q 3841 3044 3547 2687 
+Q 3253 2331 2772 2241 
+z
+" transform="scale(0.015625)"/>
+        <path id="DejaVuSans-Oblique-48" d="M 3078 2063 
+Q 3088 2113 3092 2166 
+Q 3097 2219 3097 2272 
+Q 3097 2653 2873 2875 
+Q 2650 3097 2266 3097 
+Q 1838 3097 1509 2826 
+Q 1181 2556 1013 2059 
+L 3078 2063 
+z
+M 3578 1613 
+L 903 1613 
+Q 884 1494 878 1425 
+Q 872 1356 872 1306 
+Q 872 872 1139 634 
+Q 1406 397 1894 397 
+Q 2269 397 2603 481 
+Q 2938 566 3225 728 
+L 3116 159 
+Q 2806 34 2476 -28 
+Q 2147 -91 1806 -91 
+Q 1078 -91 686 257 
+Q 294 606 294 1247 
+Q 294 1794 489 2264 
+Q 684 2734 1063 3103 
+Q 1306 3334 1642 3459 
+Q 1978 3584 2356 3584 
+Q 2950 3584 3301 3228 
+Q 3653 2872 3653 2272 
+Q 3653 2128 3634 1964 
+Q 3616 1800 3578 1613 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#DejaVuSans-Oblique-35" transform="translate(0 0.09375)"/>
+       <use xlink:href="#DejaVuSans-Oblique-48" transform="translate(69.482422 -14.906201) scale(0.7)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <defs>
+       <path id="m101df05edd" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m101df05edd" x="68.83" y="260.21457" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <!-- 1 second -->
+      <g transform="translate(16.951875 264.037812) scale(0.1 -0.1)">
+       <defs>
+        <path id="Verdana-56" d="M 3072 1006 
+Q 3072 528 2676 222 
+Q 2281 -84 1597 -84 
+Q 1209 -84 886 8 
+Q 563 100 344 209 
+L 344 869 
+L 375 869 
+Q 653 659 993 536 
+Q 1334 413 1647 413 
+Q 2034 413 2253 538 
+Q 2472 663 2472 931 
+Q 2472 1138 2353 1244 
+Q 2234 1350 1897 1425 
+Q 1772 1453 1570 1490 
+Q 1369 1528 1203 1572 
+Q 744 1694 551 1930 
+Q 359 2166 359 2509 
+Q 359 2725 448 2915 
+Q 538 3106 719 3256 
+Q 894 3403 1164 3489 
+Q 1434 3575 1769 3575 
+Q 2081 3575 2401 3498 
+Q 2722 3422 2934 3313 
+L 2934 2684 
+L 2903 2684 
+Q 2678 2850 2356 2964 
+Q 2034 3078 1725 3078 
+Q 1403 3078 1181 2954 
+Q 959 2831 959 2588 
+Q 959 2372 1094 2263 
+Q 1225 2153 1519 2084 
+Q 1681 2047 1882 2009 
+Q 2084 1972 2219 1941 
+Q 2628 1847 2850 1619 
+Q 3072 1388 3072 1006 
+z
+" transform="scale(0.015625)"/>
+        <path id="Verdana-48" d="M 3500 1684 
+L 928 1684 
+Q 928 1363 1025 1123 
+Q 1122 884 1291 731 
+Q 1453 581 1676 506 
+Q 1900 431 2169 431 
+Q 2525 431 2886 573 
+Q 3247 716 3400 853 
+L 3431 853 
+L 3431 213 
+Q 3134 88 2825 3 
+Q 2516 -81 2175 -81 
+Q 1306 -81 818 389 
+Q 331 859 331 1725 
+Q 331 2581 798 3084 
+Q 1266 3588 2028 3588 
+Q 2734 3588 3117 3175 
+Q 3500 2763 3500 2003 
+L 3500 1684 
+z
+M 2928 2134 
+Q 2925 2597 2695 2850 
+Q 2466 3103 1997 3103 
+Q 1525 3103 1245 2825 
+Q 966 2547 928 2134 
+L 2928 2134 
+z
+" transform="scale(0.015625)"/>
+        <path id="Verdana-46" d="M 3159 219 
+Q 2866 78 2602 0 
+Q 2338 -78 2041 -78 
+Q 1663 -78 1347 33 
+Q 1031 144 806 369 
+Q 578 594 453 937 
+Q 328 1281 328 1741 
+Q 328 2597 798 3084 
+Q 1269 3572 2041 3572 
+Q 2341 3572 2630 3487 
+Q 2919 3403 3159 3281 
+L 3159 2628 
+L 3128 2628 
+Q 2859 2838 2573 2950 
+Q 2288 3063 2016 3063 
+Q 1516 3063 1227 2727 
+Q 938 2391 938 1741 
+Q 938 1109 1220 770 
+Q 1503 431 2016 431 
+Q 2194 431 2378 478 
+Q 2563 525 2709 600 
+Q 2838 666 2950 739 
+Q 3063 813 3128 866 
+L 3159 866 
+L 3159 219 
+z
+" transform="scale(0.015625)"/>
+        <path id="Verdana-52" d="M 3553 1744 
+Q 3553 891 3115 397 
+Q 2678 -97 1944 -97 
+Q 1203 -97 767 397 
+Q 331 891 331 1744 
+Q 331 2597 767 3092 
+Q 1203 3588 1944 3588 
+Q 2678 3588 3115 3092 
+Q 3553 2597 3553 1744 
+z
+M 2947 1744 
+Q 2947 2422 2681 2751 
+Q 2416 3081 1944 3081 
+Q 1466 3081 1202 2751 
+Q 938 2422 938 1744 
+Q 938 1088 1203 748 
+Q 1469 409 1944 409 
+Q 2413 409 2680 745 
+Q 2947 1081 2947 1744 
+z
+" transform="scale(0.015625)"/>
+        <path id="Verdana-51" d="M 3497 0 
+L 2909 0 
+L 2909 1988 
+Q 2909 2228 2881 2439 
+Q 2853 2650 2778 2769 
+Q 2700 2900 2553 2964 
+Q 2406 3028 2172 3028 
+Q 1931 3028 1668 2909 
+Q 1406 2791 1166 2606 
+L 1166 0 
+L 578 0 
+L 578 3491 
+L 1166 3491 
+L 1166 3103 
+Q 1441 3331 1734 3459 
+Q 2028 3588 2338 3588 
+Q 2903 3588 3200 3247 
+Q 3497 2906 3497 2266 
+L 3497 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="Verdana-47" d="M 3409 0 
+L 2822 0 
+L 2822 366 
+Q 2569 147 2294 25 
+Q 2019 -97 1697 -97 
+Q 1072 -97 705 384 
+Q 338 866 338 1719 
+Q 338 2163 464 2509 
+Q 591 2856 806 3100 
+Q 1019 3338 1301 3463 
+Q 1584 3588 1888 3588 
+Q 2163 3588 2375 3530 
+Q 2588 3472 2822 3350 
+L 2822 4863 
+L 3409 4863 
+L 3409 0 
+z
+M 2822 859 
+L 2822 2863 
+Q 2584 2969 2396 3009 
+Q 2209 3050 1988 3050 
+Q 1494 3050 1219 2706 
+Q 944 2363 944 1731 
+Q 944 1109 1156 786 
+Q 1369 463 1838 463 
+Q 2088 463 2344 573 
+Q 2600 684 2822 859 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Verdana-14"/>
+       <use xlink:href="#Verdana-3" transform="translate(63.578125 0)"/>
+       <use xlink:href="#Verdana-56" transform="translate(98.734375 0)"/>
+       <use xlink:href="#Verdana-48" transform="translate(150.828125 0)"/>
+       <use xlink:href="#Verdana-46" transform="translate(210.40625 0)"/>
+       <use xlink:href="#Verdana-52" transform="translate(262.5 0)"/>
+       <use xlink:href="#Verdana-51" transform="translate(323.1875 0)"/>
+       <use xlink:href="#Verdana-47" transform="translate(386.46875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m101df05edd" x="68.83" y="221.435547" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <!-- 1 minute -->
+      <g transform="translate(16.931563 225.258789) scale(0.1 -0.1)">
+       <defs>
+        <path id="Verdana-4c" d="M 1209 4075 
+L 547 4075 
+L 547 4684 
+L 1209 4684 
+L 1209 4075 
+z
+M 1172 0 
+L 584 0 
+L 584 3491 
+L 1172 3491 
+L 1172 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="Verdana-58" d="M 3472 0 
+L 2884 0 
+L 2884 388 
+Q 2588 153 2316 28 
+Q 2044 -97 1716 -97 
+Q 1166 -97 859 239 
+Q 553 575 553 1225 
+L 553 3491 
+L 1141 3491 
+L 1141 1503 
+Q 1141 1238 1166 1048 
+Q 1191 859 1272 725 
+Q 1356 588 1490 525 
+Q 1625 463 1881 463 
+Q 2109 463 2379 581 
+Q 2650 700 2884 884 
+L 2884 3491 
+L 3472 3491 
+L 3472 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="Verdana-57" d="M 2391 31 
+Q 2225 -13 2029 -41 
+Q 1834 -69 1681 -69 
+Q 1147 -69 869 218 
+Q 591 506 591 1141 
+L 591 2997 
+L 194 2997 
+L 194 3491 
+L 591 3491 
+L 591 4494 
+L 1178 4494 
+L 1178 3491 
+L 2391 3491 
+L 2391 2997 
+L 1178 2997 
+L 1178 1406 
+Q 1178 1131 1190 976 
+Q 1203 822 1278 688 
+Q 1347 563 1467 505 
+Q 1588 447 1834 447 
+Q 1978 447 2134 489 
+Q 2291 531 2359 559 
+L 2391 559 
+L 2391 31 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Verdana-14"/>
+       <use xlink:href="#Verdana-3" transform="translate(63.578125 0)"/>
+       <use xlink:href="#Verdana-50" transform="translate(98.734375 0)"/>
+       <use xlink:href="#Verdana-4c" transform="translate(196 0)"/>
+       <use xlink:href="#Verdana-51" transform="translate(223.4375 0)"/>
+       <use xlink:href="#Verdana-58" transform="translate(286.71875 0)"/>
+       <use xlink:href="#Verdana-57" transform="translate(350 0)"/>
+       <use xlink:href="#Verdana-48" transform="translate(389.40625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m101df05edd" x="68.83" y="182.656524" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <!-- 1 hour -->
+      <g transform="translate(28.964375 186.479766) scale(0.1 -0.1)">
+       <defs>
+        <path id="Verdana-4b" d="M 3497 0 
+L 2909 0 
+L 2909 1988 
+Q 2909 2228 2881 2439 
+Q 2853 2650 2778 2769 
+Q 2700 2900 2553 2964 
+Q 2406 3028 2172 3028 
+Q 1931 3028 1668 2909 
+Q 1406 2791 1166 2606 
+L 1166 0 
+L 578 0 
+L 578 4863 
+L 1166 4863 
+L 1166 3103 
+Q 1441 3331 1734 3459 
+Q 2028 3588 2338 3588 
+Q 2903 3588 3200 3247 
+Q 3497 2906 3497 2266 
+L 3497 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="Verdana-55" d="M 2756 2850 
+L 2725 2850 
+Q 2594 2881 2470 2895 
+Q 2347 2909 2178 2909 
+Q 1906 2909 1653 2789 
+Q 1400 2669 1166 2478 
+L 1166 0 
+L 578 0 
+L 578 3491 
+L 1166 3491 
+L 1166 2975 
+Q 1516 3256 1783 3373 
+Q 2050 3491 2328 3491 
+Q 2481 3491 2550 3483 
+Q 2619 3475 2756 3453 
+L 2756 2850 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Verdana-14"/>
+       <use xlink:href="#Verdana-3" transform="translate(63.578125 0)"/>
+       <use xlink:href="#Verdana-4b" transform="translate(98.734375 0)"/>
+       <use xlink:href="#Verdana-52" transform="translate(162.015625 0)"/>
+       <use xlink:href="#Verdana-58" transform="translate(222.703125 0)"/>
+       <use xlink:href="#Verdana-55" transform="translate(285.984375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m101df05edd" x="68.83" y="152.556023" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <!-- 1 day -->
+      <g transform="translate(33.878438 156.379265) scale(0.1 -0.1)">
+       <defs>
+        <path id="Verdana-44" d="M 3291 0 
+L 2706 0 
+L 2706 372 
+Q 2628 319 2495 223 
+Q 2363 128 2238 72 
+Q 2091 0 1900 -48 
+Q 1709 -97 1453 -97 
+Q 981 -97 653 215 
+Q 325 528 325 1013 
+Q 325 1409 495 1654 
+Q 666 1900 981 2041 
+Q 1300 2181 1747 2231 
+Q 2194 2281 2706 2306 
+L 2706 2397 
+Q 2706 2597 2636 2728 
+Q 2566 2859 2434 2934 
+Q 2309 3006 2134 3031 
+Q 1959 3056 1769 3056 
+Q 1538 3056 1253 2995 
+Q 969 2934 666 2819 
+L 634 2819 
+L 634 3416 
+Q 806 3463 1131 3519 
+Q 1456 3575 1772 3575 
+Q 2141 3575 2414 3514 
+Q 2688 3453 2888 3306 
+Q 3084 3163 3187 2934 
+Q 3291 2706 3291 2369 
+L 3291 0 
+z
+M 2706 859 
+L 2706 1831 
+Q 2438 1816 2073 1784 
+Q 1709 1753 1497 1694 
+Q 1244 1622 1087 1470 
+Q 931 1319 931 1053 
+Q 931 753 1112 601 
+Q 1294 450 1666 450 
+Q 1975 450 2231 570 
+Q 2488 691 2706 859 
+z
+" transform="scale(0.015625)"/>
+        <path id="Verdana-5c" d="M 3597 3491 
+L 1559 -1288 
+L 931 -1288 
+L 1581 169 
+L 191 3491 
+L 828 3491 
+L 1900 903 
+L 2981 3491 
+L 3597 3491 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Verdana-14"/>
+       <use xlink:href="#Verdana-3" transform="translate(63.578125 0)"/>
+       <use xlink:href="#Verdana-47" transform="translate(98.734375 0)"/>
+       <use xlink:href="#Verdana-44" transform="translate(161.046875 0)"/>
+       <use xlink:href="#Verdana-5c" transform="translate(220.328125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m101df05edd" x="68.83" y="120.342049" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <!-- 1 month -->
+      <g transform="translate(19.564375 124.165291) scale(0.1 -0.1)">
+       <use xlink:href="#Verdana-14"/>
+       <use xlink:href="#Verdana-3" transform="translate(63.578125 0)"/>
+       <use xlink:href="#Verdana-50" transform="translate(98.734375 0)"/>
+       <use xlink:href="#Verdana-52" transform="translate(196 0)"/>
+       <use xlink:href="#Verdana-51" transform="translate(256.6875 0)"/>
+       <use xlink:href="#Verdana-57" transform="translate(319.96875 0)"/>
+       <use xlink:href="#Verdana-4b" transform="translate(359.375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m101df05edd" x="68.83" y="96.675954" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <!-- 1 year -->
+      <g transform="translate(29.894063 100.499197) scale(0.1 -0.1)">
+       <use xlink:href="#Verdana-14"/>
+       <use xlink:href="#Verdana-3" transform="translate(63.578125 0)"/>
+       <use xlink:href="#Verdana-5c" transform="translate(98.734375 0)"/>
+       <use xlink:href="#Verdana-48" transform="translate(157.046875 0)"/>
+       <use xlink:href="#Verdana-44" transform="translate(216.625 0)"/>
+       <use xlink:href="#Verdana-55" transform="translate(276.6875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m101df05edd" x="68.83" y="74.867336" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <!-- 10 years -->
+      <g transform="translate(18.326875 78.690578) scale(0.1 -0.1)">
+       <use xlink:href="#Verdana-14"/>
+       <use xlink:href="#Verdana-13" transform="translate(63.578125 0)"/>
+       <use xlink:href="#Verdana-3" transform="translate(127.15625 0)"/>
+       <use xlink:href="#Verdana-5c" transform="translate(162.3125 0)"/>
+       <use xlink:href="#Verdana-48" transform="translate(220.625 0)"/>
+       <use xlink:href="#Verdana-44" transform="translate(280.203125 0)"/>
+       <use xlink:href="#Verdana-55" transform="translate(340.265625 0)"/>
+       <use xlink:href="#Verdana-56" transform="translate(382.9375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m101df05edd" x="68.83" y="53.058717" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <!-- 100 years -->
+      <g transform="translate(11.969063 56.881959) scale(0.1 -0.1)">
+       <use xlink:href="#Verdana-14"/>
+       <use xlink:href="#Verdana-13" transform="translate(63.578125 0)"/>
+       <use xlink:href="#Verdana-13" transform="translate(127.15625 0)"/>
+       <use xlink:href="#Verdana-3" transform="translate(190.734375 0)"/>
+       <use xlink:href="#Verdana-5c" transform="translate(225.890625 0)"/>
+       <use xlink:href="#Verdana-48" transform="translate(284.203125 0)"/>
+       <use xlink:href="#Verdana-44" transform="translate(343.78125 0)"/>
+       <use xlink:href="#Verdana-55" transform="translate(403.84375 0)"/>
+       <use xlink:href="#Verdana-56" transform="translate(446.515625 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="patch_5">
+    <path d="M 99.66313 260.21457 
+C 107.840172 260.21457 115.683404 258.171569 121.465445 254.535514 
+C 127.247487 250.899459 130.49626 245.967217 130.49626 240.825059 
+C 130.49626 235.6829 127.247487 230.750659 121.465445 227.114604 
+C 115.683404 223.478549 107.840172 221.435547 99.66313 221.435547 
+C 91.486088 221.435547 83.642856 223.478549 77.860815 227.114604 
+C 72.078773 230.750659 68.83 235.6829 68.83 240.825059 
+C 68.83 245.967217 72.078773 250.899459 77.860815 254.535514 
+C 83.642856 258.171569 91.486088 260.21457 99.66313 260.21457 
+z
+" clip-path="url(#pa64e3111a7)" style="fill: #38761d; stroke: #38761d; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 199.062643 260.21457 
+C 219.38215 260.21457 238.872158 257.36849 253.24022 252.303145 
+C 267.608281 247.2378 275.681307 240.366753 275.681307 233.203274 
+C 275.681307 226.039794 267.608281 219.168747 253.24022 214.103402 
+C 238.872158 209.038057 219.38215 206.191977 199.062643 206.191977 
+C 178.743136 206.191977 159.253128 209.038057 144.885067 214.103402 
+C 130.517005 219.168747 122.44398 226.039794 122.44398 233.203274 
+C 122.44398 240.366753 130.517005 247.2378 144.885067 252.303145 
+C 159.253128 257.36849 178.743136 260.21457 199.062643 260.21457 
+z
+" clip-path="url(#pa64e3111a7)" style="fill: #b45f06; stroke: #b45f06; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_14">
+    <!-- internal -->
+    <g style="fill: #ffffff" transform="translate(274.477047 169.765226) scale(0.08 -0.08)">
+     <defs>
+      <path id="Verdana-4f" d="M 1172 0 
+L 584 0 
+L 584 4863 
+L 1172 4863 
+L 1172 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Verdana-4c"/>
+     <use xlink:href="#Verdana-51" transform="translate(27.4375 0)"/>
+     <use xlink:href="#Verdana-57" transform="translate(90.71875 0)"/>
+     <use xlink:href="#Verdana-48" transform="translate(130.125 0)"/>
+     <use xlink:href="#Verdana-55" transform="translate(189.703125 0)"/>
+     <use xlink:href="#Verdana-51" transform="translate(232.375 0)"/>
+     <use xlink:href="#Verdana-44" transform="translate(295.65625 0)"/>
+     <use xlink:href="#Verdana-4f" transform="translate(355.71875 0)"/>
+    </g>
+    <!-- gravity -->
+    <g style="fill: #ffffff" transform="translate(275.913297 178.323819) scale(0.08 -0.08)">
+     <defs>
+      <path id="Verdana-4a" d="M 3409 397 
+Q 3409 -491 3006 -906 
+Q 2603 -1322 1766 -1322 
+Q 1488 -1322 1223 -1283 
+Q 959 -1244 703 -1172 
+L 703 -572 
+L 734 -572 
+Q 878 -628 1190 -711 
+Q 1503 -794 1816 -794 
+Q 2116 -794 2312 -722 
+Q 2509 -650 2619 -522 
+Q 2728 -400 2775 -228 
+Q 2822 -56 2822 156 
+L 2822 475 
+Q 2556 263 2314 158 
+Q 2072 53 1697 53 
+Q 1072 53 705 504 
+Q 338 956 338 1778 
+Q 338 2228 464 2554 
+Q 591 2881 809 3119 
+Q 1013 3341 1303 3464 
+Q 1594 3588 1881 3588 
+Q 2184 3588 2389 3527 
+Q 2594 3466 2822 3341 
+L 2859 3491 
+L 3409 3491 
+L 3409 397 
+z
+M 2822 959 
+L 2822 2863 
+Q 2588 2969 2386 3014 
+Q 2184 3059 1984 3059 
+Q 1500 3059 1222 2734 
+Q 944 2409 944 1791 
+Q 944 1203 1150 900 
+Q 1356 597 1834 597 
+Q 2091 597 2348 695 
+Q 2606 794 2822 959 
+z
+" transform="scale(0.015625)"/>
+      <path id="Verdana-59" d="M 3597 3491 
+L 2184 0 
+L 1594 0 
+L 191 3491 
+L 828 3491 
+L 1909 713 
+L 2981 3491 
+L 3597 3491 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Verdana-4a"/>
+     <use xlink:href="#Verdana-55" transform="translate(62.3125 0)"/>
+     <use xlink:href="#Verdana-44" transform="translate(103.234375 0)"/>
+     <use xlink:href="#Verdana-59" transform="translate(162.515625 0)"/>
+     <use xlink:href="#Verdana-4c" transform="translate(221.703125 0)"/>
+     <use xlink:href="#Verdana-57" transform="translate(249.140625 0)"/>
+     <use xlink:href="#Verdana-5c" transform="translate(288.0625 0)"/>
+    </g>
+    <!-- waves -->
+    <g style="fill: #ffffff" transform="translate(277.397672 186.882569) scale(0.08 -0.08)">
+     <defs>
+      <path id="Verdana-5a" d="M 4969 3491 
+L 4059 0 
+L 3516 0 
+L 2619 2691 
+L 1728 0 
+L 1188 0 
+L 269 3491 
+L 881 3491 
+L 1522 788 
+L 2394 3491 
+L 2878 3491 
+L 3772 788 
+L 4378 3491 
+L 4969 3491 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Verdana-5a"/>
+     <use xlink:href="#Verdana-44" transform="translate(80.875 0)"/>
+     <use xlink:href="#Verdana-59" transform="translate(140.15625 0)"/>
+     <use xlink:href="#Verdana-48" transform="translate(198.46875 0)"/>
+     <use xlink:href="#Verdana-56" transform="translate(258.046875 0)"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <!-- synoptic -->
+    <g style="fill: #ffffff" transform="translate(360.688224 138.536871) scale(0.08 -0.08)">
+     <defs>
+      <path id="Verdana-53" d="M 3650 1788 
+Q 3650 1363 3528 1011 
+Q 3406 659 3184 416 
+Q 2978 184 2698 57 
+Q 2419 -69 2106 -69 
+Q 1834 -69 1614 -9 
+Q 1394 50 1166 175 
+L 1166 -1288 
+L 578 -1288 
+L 578 3491 
+L 1166 3491 
+L 1166 3125 
+Q 1400 3322 1692 3455 
+Q 1984 3588 2316 3588 
+Q 2947 3588 3298 3111 
+Q 3650 2634 3650 1788 
+z
+M 3044 1772 
+Q 3044 2403 2828 2715 
+Q 2613 3028 2166 3028 
+Q 1913 3028 1656 2918 
+Q 1400 2809 1166 2631 
+L 1166 653 
+Q 1416 541 1595 500 
+Q 1775 459 2003 459 
+Q 2494 459 2769 790 
+Q 3044 1122 3044 1772 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Verdana-56"/>
+     <use xlink:href="#Verdana-5c" transform="translate(52.09375 0)"/>
+     <use xlink:href="#Verdana-51" transform="translate(111.28125 0)"/>
+     <use xlink:href="#Verdana-52" transform="translate(174.5625 0)"/>
+     <use xlink:href="#Verdana-53" transform="translate(235.25 0)"/>
+     <use xlink:href="#Verdana-57" transform="translate(297.5625 0)"/>
+     <use xlink:href="#Verdana-4c" transform="translate(336.96875 0)"/>
+     <use xlink:href="#Verdana-46" transform="translate(364.40625 0)"/>
+    </g>
+    <!-- storms -->
+    <g style="fill: #ffffff" transform="translate(363.579474 147.095464) scale(0.08 -0.08)">
+     <use xlink:href="#Verdana-56"/>
+     <use xlink:href="#Verdana-57" transform="translate(52.09375 0)"/>
+     <use xlink:href="#Verdana-52" transform="translate(91.5 0)"/>
+     <use xlink:href="#Verdana-55" transform="translate(152.1875 0)"/>
+     <use xlink:href="#Verdana-50" transform="translate(194.859375 0)"/>
+     <use xlink:href="#Verdana-56" transform="translate(292.125 0)"/>
+    </g>
+   </g>
+   <g id="patch_7">
+    <path d="M 68.83 260.21457 
+L 68.83 10.8 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 68.83 260.21457 
+L 457.2 260.21457 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_16">
+    <!-- molecular -->
+    <g style="fill: #ffffff" transform="translate(80.042505 238.778028) scale(0.08 -0.08)">
+     <use xlink:href="#Verdana-50"/>
+     <use xlink:href="#Verdana-52" transform="translate(97.265625 0)"/>
+     <use xlink:href="#Verdana-4f" transform="translate(157.953125 0)"/>
+     <use xlink:href="#Verdana-48" transform="translate(185.390625 0)"/>
+     <use xlink:href="#Verdana-46" transform="translate(244.96875 0)"/>
+     <use xlink:href="#Verdana-58" transform="translate(297.0625 0)"/>
+     <use xlink:href="#Verdana-4f" transform="translate(360.34375 0)"/>
+     <use xlink:href="#Verdana-44" transform="translate(387.78125 0)"/>
+     <use xlink:href="#Verdana-55" transform="translate(447.84375 0)"/>
+    </g>
+    <!-- diffusion -->
+    <g style="fill: #ffffff" transform="translate(82.58938 247.336934) scale(0.08 -0.08)">
+     <defs>
+      <path id="Verdana-49" d="M 2456 4294 
+L 2425 4294 
+Q 2328 4322 2172 4351 
+Q 2016 4381 1897 4381 
+Q 1519 4381 1348 4214 
+Q 1178 4047 1178 3609 
+L 1178 3491 
+L 2238 3491 
+L 2238 2997 
+L 1197 2997 
+L 1197 0 
+L 609 0 
+L 609 2997 
+L 213 2997 
+L 213 3491 
+L 609 3491 
+L 609 3606 
+Q 609 4228 918 4561 
+Q 1228 4894 1813 4894 
+Q 2009 4894 2167 4875 
+Q 2325 4856 2456 4831 
+L 2456 4294 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Verdana-47"/>
+     <use xlink:href="#Verdana-4c" transform="translate(62.3125 0)"/>
+     <use xlink:href="#Verdana-49" transform="translate(89.75 0)"/>
+     <use xlink:href="#Verdana-49" transform="translate(124.90625 0)"/>
+     <use xlink:href="#Verdana-58" transform="translate(160.0625 0)"/>
+     <use xlink:href="#Verdana-56" transform="translate(223.34375 0)"/>
+     <use xlink:href="#Verdana-4c" transform="translate(275.4375 0)"/>
+     <use xlink:href="#Verdana-52" transform="translate(302.875 0)"/>
+     <use xlink:href="#Verdana-51" transform="translate(363.5625 0)"/>
+    </g>
+   </g>
+   <g id="patch_9">
+    <path d="M 159.570654 228.000596 
+C 174.009476 228.000596 187.858865 225.957594 198.068653 222.321539 
+C 208.278442 218.685484 214.015047 213.753243 214.015047 208.611084 
+C 214.015047 203.468926 208.278442 198.536684 198.068653 194.900629 
+C 187.858865 191.264574 174.009476 189.221573 159.570654 189.221573 
+C 145.131833 189.221573 131.282444 191.264574 121.072655 194.900629 
+C 110.862866 198.536684 105.126262 203.468926 105.126262 208.611084 
+C 105.126262 213.753243 110.862866 218.685484 121.072655 222.321539 
+C 131.282444 225.957594 145.131833 228.000596 159.570654 228.000596 
+z
+" clip-path="url(#pa64e3111a7)" style="fill: #bf9000; stroke: #bf9000; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_17">
+    <!-- surface -->
+    <g style="fill: #ffffff" transform="translate(198.983648 235.5182) scale(0.08 -0.08)">
+     <use xlink:href="#Verdana-56"/>
+     <use xlink:href="#Verdana-58" transform="translate(52.09375 0)"/>
+     <use xlink:href="#Verdana-55" transform="translate(115.375 0)"/>
+     <use xlink:href="#Verdana-49" transform="translate(158.046875 0)"/>
+     <use xlink:href="#Verdana-44" transform="translate(193.203125 0)"/>
+     <use xlink:href="#Verdana-46" transform="translate(253.265625 0)"/>
+     <use xlink:href="#Verdana-48" transform="translate(305.359375 0)"/>
+    </g>
+    <!-- gravity waves -->
+    <g style="fill: #ffffff" transform="translate(185.879273 244.076794) scale(0.08 -0.08)">
+     <use xlink:href="#Verdana-4a"/>
+     <use xlink:href="#Verdana-55" transform="translate(62.3125 0)"/>
+     <use xlink:href="#Verdana-44" transform="translate(103.234375 0)"/>
+     <use xlink:href="#Verdana-59" transform="translate(162.515625 0)"/>
+     <use xlink:href="#Verdana-4c" transform="translate(221.703125 0)"/>
+     <use xlink:href="#Verdana-57" transform="translate(249.140625 0)"/>
+     <use xlink:href="#Verdana-5c" transform="translate(288.0625 0)"/>
+     <use xlink:href="#Verdana-3" transform="translate(347.25 0)"/>
+     <use xlink:href="#Verdana-5a" transform="translate(382.40625 0)"/>
+     <use xlink:href="#Verdana-44" transform="translate(463.28125 0)"/>
+     <use xlink:href="#Verdana-59" transform="translate(522.5625 0)"/>
+     <use xlink:href="#Verdana-48" transform="translate(580.875 0)"/>
+     <use xlink:href="#Verdana-56" transform="translate(640.453125 0)"/>
+    </g>
+   </g>
+   <g id="patch_10">
+    <path d="M 317.4407 159.121072 
+C 325.617742 159.121072 333.460974 157.626257 339.243015 154.965844 
+C 345.025057 152.305431 348.27383 148.69663 348.27383 144.934238 
+C 348.27383 141.171846 345.025057 137.563045 339.243015 134.902632 
+C 333.460974 132.242219 325.617742 130.747404 317.4407 130.747404 
+C 309.263658 130.747404 301.420426 132.242219 295.638385 134.902632 
+C 289.856343 137.563045 286.60757 141.171846 286.60757 144.934238 
+C 286.60757 148.69663 289.856343 152.305431 295.638385 154.965844 
+C 301.420426 157.626257 309.263658 159.121072 317.4407 159.121072 
+z
+" clip-path="url(#pa64e3111a7)" style="fill: #3d85c6; stroke: #3d85c6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 277.208592 131.417464 
+Q 291.225948 135.529786 303.876893 139.241239 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 301.144117 137.18894 
+L 303.876893 139.241239 
+L 300.468495 139.49188 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="text_18">
+    <!-- fronts and -->
+    <g transform="translate(232.163178 122.188498) scale(0.08 -0.08)">
+     <use xlink:href="#Verdana-49"/>
+     <use xlink:href="#Verdana-55" transform="translate(35.15625 0)"/>
+     <use xlink:href="#Verdana-52" transform="translate(77.828125 0)"/>
+     <use xlink:href="#Verdana-51" transform="translate(138.515625 0)"/>
+     <use xlink:href="#Verdana-57" transform="translate(201.796875 0)"/>
+     <use xlink:href="#Verdana-56" transform="translate(241.203125 0)"/>
+     <use xlink:href="#Verdana-3" transform="translate(293.296875 0)"/>
+     <use xlink:href="#Verdana-44" transform="translate(328.453125 0)"/>
+     <use xlink:href="#Verdana-51" transform="translate(388.515625 0)"/>
+     <use xlink:href="#Verdana-47" transform="translate(451.796875 0)"/>
+    </g>
+    <!-- filaments -->
+    <g transform="translate(232.163178 130.747404) scale(0.08 -0.08)">
+     <use xlink:href="#Verdana-49"/>
+     <use xlink:href="#Verdana-4c" transform="translate(35.15625 0)"/>
+     <use xlink:href="#Verdana-4f" transform="translate(62.59375 0)"/>
+     <use xlink:href="#Verdana-44" transform="translate(90.03125 0)"/>
+     <use xlink:href="#Verdana-50" transform="translate(150.09375 0)"/>
+     <use xlink:href="#Verdana-48" transform="translate(247.359375 0)"/>
+     <use xlink:href="#Verdana-51" transform="translate(306.9375 0)"/>
+     <use xlink:href="#Verdana-57" transform="translate(370.21875 0)"/>
+     <use xlink:href="#Verdana-56" transform="translate(409.625 0)"/>
+    </g>
+   </g>
+   <g id="patch_12">
+    <path d="M 330.125699 165.68612 
+C 334.93864 165.68612 339.555103 164.100331 342.958366 161.278004 
+C 346.361628 158.455677 348.27383 154.627243 348.27383 150.63587 
+C 348.27383 146.644496 346.361628 142.816062 342.958366 139.993735 
+C 339.555103 137.171408 334.93864 135.585619 330.125699 135.585619 
+C 325.312759 135.585619 320.696296 137.171408 317.293033 139.993735 
+C 313.88977 142.816062 311.977568 146.644496 311.977568 150.63587 
+C 311.977568 154.627243 313.88977 158.455677 317.293033 161.278004 
+C 320.696296 164.100331 325.312759 165.68612 330.125699 165.68612 
+z
+" clip-path="url(#pa64e3111a7)" style="fill: #38761d; stroke: #38761d; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 362.467277 161.235502 
+Q 350.298469 158.651579 339.522604 156.363433 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 342.403564 158.20193 
+L 339.522604 156.363433 
+L 342.902065 155.854273 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="text_19">
+    <!-- coastally -->
+    <g transform="translate(366.421961 159.473242) scale(0.08 -0.08)">
+     <use xlink:href="#Verdana-46"/>
+     <use xlink:href="#Verdana-52" transform="translate(52.09375 0)"/>
+     <use xlink:href="#Verdana-44" transform="translate(112.78125 0)"/>
+     <use xlink:href="#Verdana-56" transform="translate(172.84375 0)"/>
+     <use xlink:href="#Verdana-57" transform="translate(224.9375 0)"/>
+     <use xlink:href="#Verdana-44" transform="translate(264.34375 0)"/>
+     <use xlink:href="#Verdana-4f" transform="translate(324.40625 0)"/>
+     <use xlink:href="#Verdana-4f" transform="translate(351.84375 0)"/>
+     <use xlink:href="#Verdana-5c" transform="translate(379.28125 0)"/>
+    </g>
+    <!-- trapped -->
+    <g transform="translate(366.421961 168.031836) scale(0.08 -0.08)">
+     <use xlink:href="#Verdana-57"/>
+     <use xlink:href="#Verdana-55" transform="translate(39.40625 0)"/>
+     <use xlink:href="#Verdana-44" transform="translate(80.328125 0)"/>
+     <use xlink:href="#Verdana-53" transform="translate(140.390625 0)"/>
+     <use xlink:href="#Verdana-53" transform="translate(202.703125 0)"/>
+     <use xlink:href="#Verdana-48" transform="translate(265.015625 0)"/>
+     <use xlink:href="#Verdana-47" transform="translate(324.59375 0)"/>
+    </g>
+    <!-- waves -->
+    <g transform="translate(366.421961 176.59043) scale(0.08 -0.08)">
+     <use xlink:href="#Verdana-5a"/>
+     <use xlink:href="#Verdana-44" transform="translate(80.875 0)"/>
+     <use xlink:href="#Verdana-59" transform="translate(140.15625 0)"/>
+     <use xlink:href="#Verdana-48" transform="translate(198.46875 0)"/>
+     <use xlink:href="#Verdana-56" transform="translate(258.046875 0)"/>
+    </g>
+   </g>
+   <g id="patch_14">
+    <path d="M 395.496355 74.867336 
+C 405.122236 74.867336 414.355162 72.569442 421.161688 68.479739 
+C 427.968214 64.390036 431.792617 58.84243 431.792617 53.058717 
+C 431.792617 47.275003 427.968214 41.727397 421.161688 37.637694 
+C 414.355162 33.547991 405.122236 31.250098 395.496355 31.250098 
+C 385.870474 31.250098 376.637548 33.547991 369.831022 37.637694 
+C 363.024497 41.727397 359.200093 47.275003 359.200093 53.058717 
+C 359.200093 58.84243 363.024497 64.390036 369.831022 68.479739 
+C 376.637548 72.569442 385.870474 74.867336 395.496355 74.867336 
+z
+" clip-path="url(#pa64e3111a7)" style="fill: #38761d; stroke: #38761d; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 395.496355 96.675954 
+C 405.122236 96.675954 414.355162 95.527008 421.161688 93.482156 
+C 427.968214 91.437305 431.792617 88.663502 431.792617 85.771645 
+C 431.792617 82.879788 427.968214 80.105985 421.161688 78.061134 
+C 414.355162 76.016282 405.122236 74.867336 395.496355 74.867336 
+C 385.870474 74.867336 376.637548 76.016282 369.831022 78.061134 
+C 363.024497 80.105985 359.200093 82.879788 359.200093 85.771645 
+C 359.200093 88.663502 363.024497 91.437305 369.831022 93.482156 
+C 376.637548 95.527008 385.870474 96.675954 395.496355 96.675954 
+z
+" clip-path="url(#pa64e3111a7)" style="fill: #3d85c6; stroke: #3d85c6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_20">
+    <!-- isotropic -->
+    <g style="fill: #ffffff" transform="translate(142.577529 206.564209) scale(0.08 -0.08)">
+     <use xlink:href="#Verdana-4c"/>
+     <use xlink:href="#Verdana-56" transform="translate(27.4375 0)"/>
+     <use xlink:href="#Verdana-52" transform="translate(79.53125 0)"/>
+     <use xlink:href="#Verdana-57" transform="translate(140.21875 0)"/>
+     <use xlink:href="#Verdana-55" transform="translate(179.625 0)"/>
+     <use xlink:href="#Verdana-52" transform="translate(222.296875 0)"/>
+     <use xlink:href="#Verdana-53" transform="translate(282.984375 0)"/>
+     <use xlink:href="#Verdana-4c" transform="translate(345.296875 0)"/>
+     <use xlink:href="#Verdana-46" transform="translate(372.734375 0)"/>
+    </g>
+    <!-- turbulence -->
+    <g style="fill: #ffffff" transform="translate(138.253779 215.122803) scale(0.08 -0.08)">
+     <defs>
+      <path id="Verdana-45" d="M 3650 1772 
+Q 3650 1334 3526 984 
+Q 3403 634 3194 397 
+Q 2972 150 2706 26 
+Q 2441 -97 2122 -97 
+Q 1825 -97 1603 -26 
+Q 1381 44 1166 163 
+L 1128 0 
+L 578 0 
+L 578 4863 
+L 1166 4863 
+L 1166 3125 
+Q 1413 3328 1691 3458 
+Q 1969 3588 2316 3588 
+Q 2934 3588 3292 3113 
+Q 3650 2638 3650 1772 
+z
+M 3044 1756 
+Q 3044 2381 2837 2704 
+Q 2631 3028 2172 3028 
+Q 1916 3028 1653 2917 
+Q 1391 2806 1166 2631 
+L 1166 631 
+Q 1416 519 1595 475 
+Q 1775 431 2003 431 
+Q 2491 431 2767 751 
+Q 3044 1072 3044 1756 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Verdana-57"/>
+     <use xlink:href="#Verdana-58" transform="translate(39.40625 0)"/>
+     <use xlink:href="#Verdana-55" transform="translate(102.6875 0)"/>
+     <use xlink:href="#Verdana-45" transform="translate(145.359375 0)"/>
+     <use xlink:href="#Verdana-58" transform="translate(207.671875 0)"/>
+     <use xlink:href="#Verdana-4f" transform="translate(270.953125 0)"/>
+     <use xlink:href="#Verdana-48" transform="translate(298.390625 0)"/>
+     <use xlink:href="#Verdana-51" transform="translate(357.96875 0)"/>
+     <use xlink:href="#Verdana-46" transform="translate(421.25 0)"/>
+     <use xlink:href="#Verdana-48" transform="translate(473.34375 0)"/>
+    </g>
+   </g>
+   <g id="patch_16">
+    <path d="M 351.978226 134.125602 
+C 359.688846 134.125602 367.084696 132.452814 372.536928 129.475649 
+C 377.989159 126.498484 381.05262 122.460016 381.05262 118.249669 
+C 381.05262 114.039323 377.989159 110.000854 372.536928 107.02369 
+C 367.084696 104.046525 359.688846 102.373737 351.978226 102.373737 
+C 344.267607 102.373737 336.871756 104.046525 331.419525 107.02369 
+C 325.967293 110.000854 322.903832 114.039323 322.903832 118.249669 
+C 322.903832 122.460016 325.967293 126.498484 331.419525 129.475649 
+C 336.871756 132.452814 344.267607 134.125602 351.978226 134.125602 
+z
+" clip-path="url(#pa64e3111a7)" style="fill: #bf9000; stroke: #bf9000; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_21">
+    <!-- climate -->
+    <g style="fill: #ffffff" transform="translate(380.965105 55.291138) scale(0.08 -0.08)">
+     <use xlink:href="#Verdana-46"/>
+     <use xlink:href="#Verdana-4f" transform="translate(52.09375 0)"/>
+     <use xlink:href="#Verdana-4c" transform="translate(79.53125 0)"/>
+     <use xlink:href="#Verdana-50" transform="translate(106.96875 0)"/>
+     <use xlink:href="#Verdana-44" transform="translate(204.234375 0)"/>
+     <use xlink:href="#Verdana-57" transform="translate(264.296875 0)"/>
+     <use xlink:href="#Verdana-48" transform="translate(303.703125 0)"/>
+    </g>
+   </g>
+   <g id="text_22">
+    <!-- enso -->
+    <g style="fill: #ffffff" transform="translate(386.07073 88.004067) scale(0.08 -0.08)">
+     <use xlink:href="#Verdana-48"/>
+     <use xlink:href="#Verdana-51" transform="translate(59.578125 0)"/>
+     <use xlink:href="#Verdana-56" transform="translate(122.859375 0)"/>
+     <use xlink:href="#Verdana-52" transform="translate(174.953125 0)"/>
+    </g>
+   </g>
+   <g id="text_23">
+    <!-- eddies -->
+    <g style="fill: #ffffff" transform="translate(339.045726 111.923498) scale(0.08 -0.08)">
+     <use xlink:href="#Verdana-48"/>
+     <use xlink:href="#Verdana-47" transform="translate(59.578125 0)"/>
+     <use xlink:href="#Verdana-47" transform="translate(121.890625 0)"/>
+     <use xlink:href="#Verdana-4c" transform="translate(184.203125 0)"/>
+     <use xlink:href="#Verdana-48" transform="translate(211.640625 0)"/>
+     <use xlink:href="#Verdana-56" transform="translate(271.21875 0)"/>
+    </g>
+    <!-- and -->
+    <g style="fill: #ffffff" transform="translate(344.551976 120.482091) scale(0.08 -0.08)">
+     <use xlink:href="#Verdana-44"/>
+     <use xlink:href="#Verdana-51" transform="translate(60.0625 0)"/>
+     <use xlink:href="#Verdana-47" transform="translate(123.34375 0)"/>
+    </g>
+    <!-- meanders -->
+    <g style="fill: #ffffff" transform="translate(332.104476 129.040685) scale(0.08 -0.08)">
+     <use xlink:href="#Verdana-50"/>
+     <use xlink:href="#Verdana-48" transform="translate(97.265625 0)"/>
+     <use xlink:href="#Verdana-44" transform="translate(156.84375 0)"/>
+     <use xlink:href="#Verdana-51" transform="translate(216.90625 0)"/>
+     <use xlink:href="#Verdana-47" transform="translate(280.1875 0)"/>
+     <use xlink:href="#Verdana-48" transform="translate(342.5 0)"/>
+     <use xlink:href="#Verdana-55" transform="translate(402.078125 0)"/>
+     <use xlink:href="#Verdana-56" transform="translate(444.75 0)"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa64e3111a7">
+   <rect x="68.83" y="10.8" width="388.37" height="249.41457"/>
+  </clipPath>
+ </defs>
+</svg>

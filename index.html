@@ -1,75 +1,94 @@
-<html lang="en">
+<!doctype html>
 <head>
-<meta name="robots" content="noindex">
-  <title> SIO ICE/BP sightnigs </title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Argen Smith</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="../main.js"></script>
 </head>
-<style>
-/* Add a black background color to the top navigation */
-.topnav {
-  background-color: #333;
-  overflow: hidden;
-  position: fixed;
-  top:0;
-}
-
-/* Style the links inside the navigation bar */
-.topnav a {
-  float: left;
-  color: #f2f2f2;
-  text-align: center;
-  padding: 14px 16px;
-  text-decoration: none;
-  font-size: 17px;
-}
-
-/* Change the color of links on hover */
-.topnav a:hover {
-  background-color: #ddd;
-  color: black;
-}
-
-/* Add a color to the active/current link */
-.topnav a.active {
-  background-color: #99ccff;
-  color: white;
-}
-
-footer {
-    background-color: #336699;
-    color: white;
-}
-</style>
 <body>
 
- <div class="topnav">
-  <a class="active" href="#home">Home</a>
-  <a href="#readme">Read Me</a>
-  <a target="_blank" rel="noopener noreferrer"  href="https://docs.google.com/forms/d/e/1FAIpQLSdrssje5c7ZF_MTF0kieuJZWpy8UlsaBf1J503RwTas9mgRRA/viewform?usp=header">Report a Sighting</a>
-  <a target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/12Xc2MyiOZQAihMyC5jL30_yjPNyHEJVttj8dk2bPJc8/edit?usp=sharing">View on Sheets</a>
+<div class="home-wrapper">
+  <div class="home-description">a wavy,<br/>turbulent<br/>ocean</div>
+  <div class="home-cartoons">
+    <img id="iw_cap" src="images/iw_cap.svg" style="width:100%"></img>
+    <img id="iw_break" src="images/iw_break.svg" style="width:100%"></img>
+    <img id="kh" src="images/kh.svg" style="width:100%"></img>
+  </div>
+  <div class="home-intro">Hello! I'm <code>Argen Smith</code>, a third year PhD student at Scripps Institution of Oceanography 
+                        studying models and measurements of waves and turbulence in the seldom-equilibrated ocean.
+                        I completed my B.S. at MIT in Physics and Earth, Atmospheric, and Planetary Sciences. 
+                        </br>
+                        </br>
+                        My work includes new methods for SWOT backscatter measurements of internal waves and theoretical work on 
+                        the basics of stratified turbulence.
+                        </div>
 </div>
 
-<div id="home">
-<br>
-<br>
-<br>
-
-<embed src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSKCbSfYPNUfxzGTEn8PHwTLrjIdABMQoQyxV9xofcQFOikyy3_6j8a7MqOC4YZgMh8Dx0aExYEUMna/pubhtml?gid=174157592&single=true&widget=false&chrome=false" height="500"  width="100%" style="height: -webkit-fill-available">
-</div>
-  </br>
-<div id="readme">
-<h1>Helpful info:</h1>
-<ul>
-  <li><b> How to ID an ICE/BP vehicle:</b><a href="https://www.facebook.com/lulac.national.dc/posts/spot-an-ice-vehicle-know-what-to-look-for-and-how-to-report-it-unmarked-cars-wit/1017984350363450/"> This facebook link </a> has some images, but please let me know if you find something better  </li>
-  <li><b> How secure is this site?</b> </li>
-  <ul>
-    <li><b>Reporting a sighting: </b> The form does not collect email addresses, but your IP may be collected by Google. If you are personally worried, you can protect yourself by using a secure VPN or submitting on a device owned by someone in less risk. </li>
-    <li><b>Viewing sightings: </b> This website does not collect any information about visitors. Your DNS provider (usually your wifi provider) can see what links you visit, so using a vpn/securer browser (duck-duck-go) would make this more secure. </li>
-    <li><b>Viewing sightings on Google Sheets: </b> Here, you will have to be logged in to view the sheet. This is the least secure and should be avoided if you're at all worried. <b>All information on the Google Sheet is shown on this page. </b>
-  </ul>
-  <li><b>Why not use cryptpad/etherpad/... ?</b> I don't know how (but would be happy to learn if you make a good case). Reach out if you have suggestions! I'm not an expert.</li>
-</ul>
+<div class="menu-wrapper">
+    <div id="menu-about"><a href="index.html/#top" onclick="checkSection()" _target="none">about</a></div>
+    <div id="menu-talks"><a href="index.html/#talks" onclick="checkSection()" _target="none">talks</a></div>
+    <div id="menu-publications"><a href="index.html/#pubs" onclick="checkSection()" _target="none">publications</a></div>
+    <div id="menu-teaching"><a href="index.html/#teaching" onclick="checkSection()" _target="none">teaching</a></div>
+    <div id="menu-code"><a href="index.html/#code" onclick="checkSection()" _target="none">code</a></div>
 </div>
 
+<div class="main-text">
+    <div id="talks">
+        <h2><a id="talks-link">talks</a></h2>
+        <ul>
+            <li>Can SWOT untangle internal tides in a single pass? (poster). Gordon Research Conferences, Ocean Mixing 2026 in Holyoke, Massachusetts</li>
+            <li>A scale for balanced motion in SWOT's view of the Nordic Seas (poster). Ocean Sciences Meeting 2026 in Glasgow, Scottland</li>
+            <li>Cold point tropopause coordinates and hygropause impacts on water vapor variability (oral). AGU Fall Meeting 2023 in San Fransisco, California</li>
+        </ul>
+    </div>
 
+    <div id="pubs">
+        <h2><a id="pubs-link">publications</a></h2>
+        <ul>
+            <li>coming soon :)</li>
+        </ul>
+    </div>
+
+    <div id="teaching">
+        <h2><a id="teaching-link">teaching</a></h2>
+        <ul>
+            <li>(TA) Introduction to Physical Oceanography, Fall 2026, taught by Prof. Sarah Purkey, UCSD</li>
+            <li>Derivatives, vector calculus and data analysis for Scripps Math Bootcamp 2025, 2026</li>
+            <li>(TA) Environmental Science and Governance, Fall 2023. Taught by Prof. Afreen Sidiqi, MIT</li>
+        </ul>
+    </div>
+
+    <div id="code">
+        <h2><a id="code-link">code</a></h2>
+        <p>You can find all of my code on <a id="li" href="https://www.github.com/argensmith" target="_blank">github</a>, 
+            but here are a few projects. 
+        </p>
+
+        <div class="project-wrapper">
+            <div class="stommel-image"><div id="stommel-desc"><a id="li" href="https://www.github.com/argensmith" target="_blank">Stommel plots:</a> 
+                </br>
+                Some clean code for creating log-log cartoons to highlight the spatial and time 
+                scales of phenomena in your work.</div></div>
+    </div>
+
+            </br>
+        <p style="font-size:small; width:100%">
+            Scientific code relies on the open source
+            work of thousands of volunteers; we can respect this work by
+            using, citing, and contributing to these projects. This starts with
+            writing code by hand instead of by LLM. 
+        </p>
+    </div>
+</div>
+
+
+<div class="contact-bar">
+    <a href="mailto:argen@ucsd.edu"><img src="images/email.png" ></img></a>
+    <a href="./cv__with_planned__Fall_2026_-1.pdf"> <img src="images/cv.png"></img></a>
+    <a href="https://www.linkedin.com/in/argen-smith-a0767a171/"><img src="images/linkedin.png"></img></a>
+    <a href="https://www.mod.ucsd.edu/comcepts2027"><img src="images/fish.png"></img></a>
+    <a href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=r40gNdUAAAAJ&gmla=AN_4Zu9ai6DIiMm3v6auGgTmNuMikN6STtPqUMf_HuuIh3MPGb8-1W1mDvzT_PuTLpSvdmadqmi8i5dfZTgns-iEmkGc2bdVQZg"><img src="images/graduate.png"></img></a>
+
+</div>
 </body>
-</html>
