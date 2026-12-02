@@ -140,7 +140,7 @@ h1 {
   border-radius: var(--highlight-box-radius);
 }
 #iw_cap {
-  background: url('/images/iw_break.svg');
+  background: url('/images/iw_cap.svg');
   width: 100%;
 }
 #iw_cap:hover {
