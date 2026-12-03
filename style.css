@@ -139,6 +139,8 @@ h1 {
   padding: var(--highlight-box-hpad) var(--highlight-box-hpad);
   border-radius: var(--highlight-box-radius);
 }
+
+
 #iw_cap {
   background: url('/images/iw_cap.svg');
   width: 100%;
@@ -163,6 +165,21 @@ h1 {
   background-image: url("images/kh_hover.svg");
 }
 
+@media only screen and (max-width: 600px) {
+
+  #iw_cap {
+    background: url("images/iw_cap_hover.svg");
+    width: 100%;
+  }
+  #iw_break {
+    background: url("images/iw_cap_hover.svg");
+    width: 100%;
+  }
+  #kh {
+    background: url("images/iw_cap_hover.svg");
+    width: 100%;
+  }
+}
 
 /* menu bar sticks to top once you've scrolled past it */
 .menu-wrapper {
@@ -203,6 +220,7 @@ h1 {
     align-items:center;
     justify-items: right;
 }
+
 #menu-about {
   grid-column:1;
   grid-row:1;
@@ -222,6 +240,25 @@ h1 {
 #menu-code {
   grid-column:1;
   grid-row:5;
+}
+
+@media only screen and (max-width: 600px) {
+  .menu-wrapper {
+    position:fixed;
+    top:1%;
+    min-height: 100vh;
+    right: 70px;
+    z-index:100;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 10px;
+    grid-auto-rows: repeat(5, 1fr);
+    align-items:center;
+    justify-items: right;
+    writing-mode: vertical-lr;
+    text-orientation: mixed; 
+}
+  
 }
 
 .menu-wrapper div.selected a {
