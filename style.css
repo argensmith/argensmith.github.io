@@ -172,11 +172,11 @@ h1 {
     width: 100%;
   }
   #iw_break {
-    background: url("images/iw_cap_hover.svg");
+    background: url("images/iw_break_hover.svg");
     width: 100%;
   }
   #kh {
-    background: url("images/iw_cap_hover.svg");
+    background: url("images/kh_hover.svg");
     width: 100%;
   }
 }
@@ -249,10 +249,8 @@ h1 {
     min-height: 100vh;
     right: 70px;
     z-index:100;
-    display: grid;
-    grid-template-columns: repeat(1, 1fr);
+    display: flex;
     gap: 10px;
-    grid-auto-rows: repeat(5, 1fr);
     align-items:center;
     justify-items: right;
     writing-mode: vertical-lr;
