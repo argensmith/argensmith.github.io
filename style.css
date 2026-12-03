@@ -123,12 +123,7 @@ h1 {
   grid-row:1/5;
   font-size: xx-large;
 }
-@media only screen and (max-width: 600px) {
-	.home-description{
-		font-size: x-large;
-    width: 100%;
-	}
-}
+
 .home-cartoons {
   grid-column:2/4;
   grid-row: 1/5;
@@ -144,6 +139,35 @@ h1 {
   font-family: Verdana;
   padding: var(--highlight-box-hpad) var(--highlight-box-hpad);
   border-radius: var(--highlight-box-radius);
+}
+
+@media only screen and (max-width: 600px) {
+	.home-description{
+		font-size: x-large;
+    width: 100%;
+	}
+  .home-wrapper {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 10px;
+    grid-auto-rows: repeat(6, 100vh/5);
+    align-items:center;
+  }
+
+  .home-description {
+    grid-column:1;
+    grid-row:1/5;
+    font-size: xx-large;
+  }
+
+  .home-cartoons {
+    grid-column:1;
+    grid-row: 2/5;
+  }
+  .home-intro {
+    grid-column:1;
+    grid-row: 5;
+  }
 }
 
 
