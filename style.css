@@ -156,7 +156,7 @@ h1 {
 
   .home-description {
     grid-column:1;
-    grid-row:1/5;
+    grid-row:1;
     font-size: xx-large;
   }
 
