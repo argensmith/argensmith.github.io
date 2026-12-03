@@ -123,6 +123,11 @@ h1 {
   grid-row:1/5;
   font-size: xx-large;
 }
+@media only screen and (max-width: 600px) {
+	.home-description{
+		font-size: large;
+	}
+}
 .home-cartoons {
   grid-column:2/4;
   grid-row: 1/5;
@@ -247,7 +252,7 @@ h1 {
     position:fixed;
     top:1%;
     min-height: 100vh;
-    right: 70px;
+    right: 15px;
     z-index:100;
     display: flex;
     gap: 10px;
