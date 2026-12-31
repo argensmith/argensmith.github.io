@@ -319,6 +319,10 @@ h1 {
   color: #1e3361;
 }
 
+.main-text div{
+  padding: 0% 5%;
+}
+
 #li {
   text-decoration: none;
   background-color: #BDC4CD;
